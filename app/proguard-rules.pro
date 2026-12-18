@@ -1,0 +1,1 @@
+-keep class httpsnindowisdompath.base44.app.** { *; }
